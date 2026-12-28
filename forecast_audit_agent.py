@@ -803,8 +803,12 @@ def main() -> int:
     ap.add_argument("--mode", choices=("v1", "v2"), required=True,
                     help="v1 verbose tool results, v2 compact summaries")
     ap.add_argument("--question", default=DEFAULT_QUESTION)
-    ap.add_argument("--data-dir", type=Path,
-                    default=here.parent / "make-fun" / "predicted",
+    default_data = next(
+        (d for d in (here / "sample-data", here,
+                     here.parent / "make-fun" / "predicted")
+         if (d / "PREDICTED-stocks.json").exists()),
+        here / "sample-data")
+    ap.add_argument("--data-dir", type=Path, default=default_data,
                     help="directory with PREDICTED-*.json sealed orders")
     ap.add_argument("--out-dir", type=Path, default=here / "out")
     ap.add_argument("--mock-model", action="store_true",

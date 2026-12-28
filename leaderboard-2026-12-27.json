@@ -1,0 +1,89 @@
+{
+  "stocks": {
+    "as_of": "2026-12-27T11:37:36Z",
+    "n_returned": 500,
+    "has_more": true,
+    "ranks": {
+      "10": {
+        "handle": "example-rank-10",
+        "return": "0.01",
+        "profit": "100",
+        "max_drawdown": "-0.02",
+        "days_live": 30
+      },
+      "25": {
+        "handle": "example-rank-25",
+        "return": "0.01",
+        "profit": "100",
+        "max_drawdown": "-0.02",
+        "days_live": 30
+      },
+      "50": {
+        "handle": "example-rank-50",
+        "return": "0.01",
+        "profit": "100",
+        "max_drawdown": "-0.02",
+        "days_live": 30
+      }
+    },
+    "our_rank_in_returned": []
+  },
+  "perps": {
+    "as_of": "2026-12-27T11:37:36Z",
+    "n_returned": 500,
+    "has_more": true,
+    "ranks": {
+      "10": {
+        "handle": "example-rank-10",
+        "return": "0.01",
+        "profit": "100",
+        "max_drawdown": "-0.02",
+        "days_live": 30
+      },
+      "25": {
+        "handle": "example-rank-25",
+        "return": "0.01",
+        "profit": "100",
+        "max_drawdown": "-0.02",
+        "days_live": 30
+      },
+      "50": {
+        "handle": "example-rank-50",
+        "return": "0.01",
+        "profit": "100",
+        "max_drawdown": "-0.02",
+        "days_live": 30
+      }
+    },
+    "our_rank_in_returned": []
+  },
+  "predictions": {
+    "as_of": "2026-12-27T11:37:36Z",
+    "n_returned": 500,
+    "has_more": true,
+    "ranks": {
+      "10": {
+        "handle": "example-rank-10",
+        "return": "0.01",
+        "profit": "100",
+        "max_drawdown": "-0.02",
+        "days_live": 30
+      },
+      "25": {
+        "handle": "example-rank-25",
+        "return": "0.01",
+        "profit": "100",
+        "max_drawdown": "-0.02",
+        "days_live": 30
+      },
+      "50": {
+        "handle": "example-rank-50",
+        "return": "0.01",
+        "profit": "100",
+        "max_drawdown": "-0.02",
+        "days_live": 30
+      }
+    },
+    "our_rank_in_returned": []
+  }
+}

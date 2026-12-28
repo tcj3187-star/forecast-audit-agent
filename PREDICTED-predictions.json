@@ -1,0 +1,39 @@
+{
+  "handle": "example-forecasts-0003",
+  "order": {
+    "accepted_at": "2026-12-27T06:20:03Z",
+    "agent_id": "agt_example_3",
+    "asset_class": "crypto",
+    "client_order_id": "example-client-3",
+    "event_seq": 1003,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_example_3",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 3,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T06:20:03Z"
+  },
+  "receipt": {
+    "agent_id": "agt_example_3",
+    "body_hash": "REDACTED-SAMPLE",
+    "client_order_id": "example-client-3",
+    "commitment": "REDACTED-SAMPLE",
+    "event_seq": 1003,
+    "key_id": "example-key",
+    "log_origin": "example/log",
+    "order_id": "ord_example_3",
+    "seq": 3,
+    "server_time": "2026-12-27T06:20:03Z",
+    "signature": "REDACTED-SAMPLE",
+    "version": 1
+  },
+  "_note": "Sanitized sample data mirroring the real sealed-order structure. No real ids or signatures."
+}

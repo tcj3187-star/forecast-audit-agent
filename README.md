@@ -15,7 +15,7 @@ the tools return compact summaries. Same question, same model, same tools:
 | Metric | v1 (verbose tools) | v2 (compact tools) |
 | --- | ---: | ---: |
 | Model / tool calls | 7 / 6 | 7 / 6 |
-| Input tokens | 11,215 | 4,985 (**−55.5%**) |
+| Input tokens | 11,215 | 4,985 (**−55.6%**) |
 | Output tokens | 1,380 | 984 |
 | Tool-result bytes | 6,239 | 2,641 (**−57.7%**) |
 | Wall time | 14.24 s | 13.68 s |
